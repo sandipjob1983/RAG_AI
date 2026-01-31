@@ -1,0 +1,8 @@
+streamlit
+fastapi
+uvicorn
+streamlit
+python-dotenv
+requests
+azure-search-documents
+openai
